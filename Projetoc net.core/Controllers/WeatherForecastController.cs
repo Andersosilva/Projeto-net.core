@@ -22,7 +22,7 @@ namespace Projetoc_net.core.Controllers
             })
             .ToArray();
 
-            return Ok(Results);
+           
         }
     }
 }
